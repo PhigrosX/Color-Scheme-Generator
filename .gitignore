@@ -1,0 +1,39 @@
+# Node / Vite build artifacts
+node_modules/
+dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Env files (add back if you need them committed)
+.env
+.env.*
+
+# OS / Editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+
+# IDE specifics
+.idea/
+*.iml
+
+# Optional caches
+*.cache
+.parcel-cache
+
+# Coverage / test output
+coverage/
+
+# Misc
+*.local
+*.swp
+*.swo
+
+# Do NOT ignore lock files unless you have a policy
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
